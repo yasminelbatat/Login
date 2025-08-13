@@ -1,0 +1,61 @@
+body{
+    background-color: #24353F;
+}
+h1{
+    color: #17A2B8;
+    font-weight: 500;
+}
+section{
+    box-shadow: black 5px 5px 30px ;
+    width: 65%;
+}
+#page1{
+    height: 380px;
+}
+#page2{
+    height: 430px;
+}
+.form-control{
+    border: white 1px solid;
+    background-color: #24353F;
+    color: white; 
+}
+.form-control:focus {
+    background-color: #24353F;
+    border: #17A2B8 1px solid;
+    box-shadow: none;
+    color: white !important;
+}
+.form-control::placeholder {
+    color: white;
+    opacity: .5;
+}
+.btn-primary{
+    --bs-btn-bg:#24353F;
+    --bs-btn-color: #17A2B8;
+    --bs-btn-border-color: #17A2B8;
+    --bs-btn-hover-bg: #17A2B8;
+    --bs-btn-hover-border-color: #17A2B8;
+}
+p a{
+    text-decoration: none;
+}
+p a:hover{
+    text-decoration: underline;
+}
+nav{
+    box-shadow: black 5px 5px 30px ;
+}
+.bg-body-tertiary {
+    --bs-bg-opacity: 1;
+    background-color: #24353F!important;
+}
+.navbar .navbar-brand{
+    color: white !important;
+    transition: none;
+}
+.nav-item .nav-link {
+    color: white;
+    border: yellow solid 1px;
+    border-radius: 7px;
+}
